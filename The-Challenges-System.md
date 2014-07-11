@@ -22,6 +22,8 @@ Given the design discussion above, it seems we will need a variety of tables.
     categoryID - number, unique, primary key
     categoryName - string
 
+For example, we might have an id of 1 for "Basic, Static, Greyscale" and 2 for "Intermediate, Static, Greyscale".  (Hmmm ... will we always have triplets?  In that case, we might have three things for the category: complexity (basic, intermediate, advanced), interactivity (static, animated, interactive, interactive and animated), color (greyscale, rgb, hsv).
+
 ### Challenge
 
     challengeID - number, unique, primary key
@@ -35,6 +37,8 @@ Given the design discussion above, it seems we will need a variety of tables.
     code - string
     rating - number (or are ratings stored elsewhere?)
     anything else you think is relevant
+
+E.g. (1,1,3,0,[now],[now],'Basic Circle','Circles are simple shapes that we see everywhere.  But how do we create one in MIST?  See if you can figure it out.','sign(wsum(multiply(x,x),multiply(y,y)))',0)
 
 ### Challenge Completion
 
@@ -89,3 +93,7 @@ We can treat animated images as a sequence of static images, using the `renderAt
 10. Add completion system.
 
 In parallel, you might have Daniel (or someone) write the "do they match" algorithm.
+
+## Questions
+
+* Do we include a hints system?
