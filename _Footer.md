@@ -1,0 +1,1 @@
+MathOverImages is the framework for the MIST platform. A live implementation of this framework is available at http://glimmer.grinnell.edu.
