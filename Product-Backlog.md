@@ -16,7 +16,7 @@
 
 ## Intermediate
 
-* Challenge system
+* [Challenge system](https://github.com/GlimmerLabs/MathOverImages/wiki/The-Challenges-System)
 * Badges
 * MIST.Functions in GUI
 * Scrolling menus of MIST functions
