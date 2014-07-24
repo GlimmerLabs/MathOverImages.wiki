@@ -11,6 +11,12 @@ General
         * All the mistgui stuff should go in mistgui-whatever.js
         * Etc.
     [ ] Look for more opportunities to refactor.
+    [ ] Consistency in naming the parts of a service (e.g., it's confusing that we have four different file names for the single image page).
+
+General Javascript
+
+    [ ] All functions have short intro comment.
+    [ ] Capitalization conventions.
 
 Backend Javascript
 
