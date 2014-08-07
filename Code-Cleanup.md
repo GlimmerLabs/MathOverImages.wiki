@@ -31,7 +31,11 @@ Backend Javascript
 
 Backend other
 
-    [ ] Rewrite all Jade files to .gejs or equivalent.
+    [-] Rewrite all Jade files to .gejs or equivalent.
+        [x] normal pages
+        [ ] non-standard pages
+            [ ] index
+            [ ] tutorials/embed
 
 GUI
 
@@ -46,7 +50,7 @@ Database
   
 CSS
 
-    [ ] Get rid of the silly indirect loads.
+    [x] Get rid of the silly indirect loads.
 
 Misc.
 
