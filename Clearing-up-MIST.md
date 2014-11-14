@@ -47,28 +47,28 @@ This part of the site is still in development. We hope to make it easier to add 
 ### Database
 MIST uses an SQL database that houses a number of tables. 
 
-Users
-  id
-  name
-  email
-  ...
-Albums
-  id
-  user id
-  name
-  images
-  ...
-Images
-  id
-  code
-  user id
-  ...
-Workspaces
-  id
-  name
-  user id
-  elements (json)
-  ...
+    Users
+      id
+      name
+      email
+      ...
+    Albums
+      id
+      user id
+      name
+      images
+      ...
+    Images
+      id
+      code
+      user id
+      ...
+    Workspaces
+      id
+      name
+      user id
+      elements (json)
+      ...
 
 Many database functions have already been written, and can be found in `Site/functions/database.js`.
 
