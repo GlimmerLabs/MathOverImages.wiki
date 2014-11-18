@@ -74,7 +74,7 @@ Many database functions have already been written, and can be found in `Site/fun
 
 Files for database maintenance are in `Site/database_maintenance`.
 ### Server
-
+The server uses a modified MEAN stack. As mentioned above, instead of MongoDB, MIST uses a MySQL database. All backend code uses Express.js and Node.js to handle HTTP requests. The language used for all backend tasks is Javascript.
 
 ### Routes
 When a link is clicked on, or a url is entered, routes.js tells the server what files to use in order to build the correct page. It exists in `Site/app`.
