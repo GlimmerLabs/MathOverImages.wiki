@@ -54,7 +54,18 @@ Whenever a user hover over a menu or toolbox item in the workspace, and tags are
 Once our infrastructure is created, we are ready to start interacting with the workspace.
 
 # Interactions
-[forthcoming]
+Here come the fun (but more complicated) part. Event listeners! An event is a function that occurs when an action is performed by the user. Events can be connected to individual shapes, groups, layers, or the whole stage. For example, on a 'click' of the 'add a value' button, we shift the function button and its underlying nodes to the right, and expand the values. On a second 'click' the values collapse, and the functions move back to the left. 
+There are also 'mouseover', 'mouseout', 'mousedown', 'mouseup', 'dragstart', 'dragmove', 'draw', and other actions you can use to create an event listener.
+
+In these next sections, we'll explore more deeply how users interact with the workspace.
+
+## Interacting with the Menu
+### Tweens (animation)
+We went over briefly how values expand in the menu, but there's a little bit more to the story. The value/function buttons and nodes move across the menu using something called a [Tween](http://kineticjs.com/docs/Kinetic.Tween.html). Tweens allow for animation, and can be used to change the scale, color, or position of an object. Tweens animate using an easing, so that the change of state is looks smoother. 
+
+The Tweens for the menu are located in `mist-gui-menuTweens.js`. 
+
+[to be continued]
 ## Dragging From the Menu
 ## Making Connections
 ## Previewing Images
