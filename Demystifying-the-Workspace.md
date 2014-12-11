@@ -15,6 +15,10 @@ One of the most important files to the system is the global variables file, `mis
 
 ### Layers
 
+[Layers](http://kineticjs.com/docs/Kinetic.Layer.html) are each tied to their own canvas element and can contain nodes, such as groups, text, or shapes.
+
+Here are the different layers in the GUI:
+
 * The line layer holds connecting lines between nodes in the work area.
 * The menu layer holds the buttons that users can click on to drag a new node into the work area.
 * The menuButton layer holds the super buttons that are used to expand the menus.
@@ -44,6 +48,26 @@ The next step is to create the basic elements that are always in the workspace: 
 In `mist-gui-makeMenu.js` the borders, menu buttons, and menu items (functions and values) are created and added to the stage in the appropriate layer.
 
 For example, the "valuesButton" ('add a value') is a group that contains an outer rectangle, a representation of a value, and text. Later on, we'll set up an event listener that performs a series of actions whenever the group 'valuesButton' is clicked on.
+
+##### Values/Functions
+
+The nodes for values and functions are created with the functions `makeValueGroup` and `makeFunctionGroup` which are found in `mist-gui-constructors.js`. These functions take a name, and x and y coordinates. In addition to styling, the constructor adds additional parameters to the group. 
+
+Values contain fields for their:
+* renderFunction (what the renderer uses to produce an image)
+* rep (representation, the text that appears on the node)
+* lineOut[] (an array of the lines going out of this value)
+* renderLayer (this node's layer for rendering the thumbnail of it's image)
+
+Functions contain fields for their:
+* numInputs (current number of inputs to the function)
+* maxInputs (maximum number of inputs the function can hold)
+* lineOut[] (an array of the lines going out of this node)
+* rep (representation, the text that appears on the node)
+* prefix (ask Earnest) 
+* separator (ask Earnest)
+* renderFunction (the expression given to the renderer to produce the image. initialized at null)
+* renderLayer (this node's layer for rendering the thumbnail of it's image)
 
 #### Make Toolbox
 
